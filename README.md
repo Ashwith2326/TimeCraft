@@ -8,7 +8,9 @@ Open `index.html` directly in a browser, or use the Live Server extension in Vis
 
 ## GitHub Pages
 
-The site is deployed automatically from the `main` branch using GitHub Actions. After the first deployment completes, it will be available at:
+For the first deployment, open the repository's **Settings → Pages** and select **GitHub Actions** as the build and deployment source. GitHub requires an owner to enable Pages for this repository; after that, pushes to `main` deploy automatically.
+
+The site will be available at:
 
 <https://ashwith2326.github.io/TimeCraft/>
 
